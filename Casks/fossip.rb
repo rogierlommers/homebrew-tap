@@ -1,6 +1,6 @@
 cask "fossip" do
-  version "0.1.0"
-  sha256 "918bc730b06d3a91d5b57c3baa091c5152d46e5e467526ac90007f90309979df"
+  version "0.2.0"
+  sha256 "43974c91d04c3f798515031a9b53163c9988995f7d4b4a60b4f2b4510959c023"
 
   url "https://github.com/rogierlommers/fossip/releases/download/macos-v#{version}/Fossip-#{version}.zip"
   name "Fossip"
